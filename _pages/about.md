@@ -36,7 +36,7 @@ Professional Experience
   [Akij Resource](https://akijresource.com/)
 - Executive (Mechanical), Project Planning & Implemnetation (May 2021 – Apr 2023)<br>
   [DBL Group](https://www.dbl-group.com/)
-- Intern, Project Planning & Implemnetation (Jan 2020 – Feb 2020)<br>
+- Intern, Planning, Development and Quality Control (Jan 2020 – Feb 2020)<br>
   [Bangladesh Cable Shilpa Limited](https://bcsl.gov.bd/)  
 
 Academic Credential
