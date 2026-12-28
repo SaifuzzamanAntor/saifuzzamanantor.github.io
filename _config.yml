@@ -13,10 +13,10 @@ repository               : "SaifuzzamanAntor/saifuzzamanantor.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Saifuzzaman"
+  name             : ""
   pronouns         :
   bio              :
-  location         :
+  location         : "Eastern Time Zone"
   employer         :
   uri              :
   email            :
@@ -24,14 +24,14 @@ author:
   # Academic websites
   academia         :
   arxiv            :
-  googlescholar    :
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=iI4gEuoAAAAJ&view_op=list_works&authuser=3&sortby=pubdate"
   inspire-hep      :
   impactstory      :
   orcid            :
   semantic         :
   ssrn             :
   pubmed           :
-  researchgate     :
+  researchgate     : "https://www.researchgate.net/profile/Saifuzzaman-Saifuzzaman-3"
   scopus           :
   zotero           :
 
@@ -54,7 +54,7 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         :
+  linkedin         : "SaifuzzamanAntor"
   mastodon         :
   medium           :
   pinterest        :
